@@ -1,0 +1,8 @@
+{
+  "name": "Remix BEST Forme — Club de Fitness \u0026 Musculation à Casablanca",
+  "description": "Salle de sport premium à Casablanca : musculation, cardio training, fitness, cross training, coaching sportif personnel et cours collectifs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
